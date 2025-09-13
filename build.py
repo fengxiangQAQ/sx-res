@@ -82,7 +82,6 @@ template = """
             </div>
             {content}
             <hr>
-            <a style="text-decoration: none; color: #34495e; font-size: 15px; font-weight: 400;" href="https://beian.miit.gov.cn/#/Integrated/recordQuery" target="_blank">闽ICP备2025107306号-1</a>
         </div>
     </body>
 </html>
